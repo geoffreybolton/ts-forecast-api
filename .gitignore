@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+
+# pytest
+.pytest_cache/
+
+# Coverage
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Persisted models
+app/saved_models/
+
+# JetBrains
+.idea/
+*.iml
+
+# Jupyter, VS Code, editors
+.ipynb_checkpoints/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+*.log.*
